@@ -62,3 +62,7 @@ Set these environment variables before starting the app.
 - `convertanything/`: server and converters. `media.py` (ffmpeg), `images.py`, `documents.py`, `files.py`, `engine.py` (job queue), `server.py`
 - `web/`: interface without a build step. `stage.js` (wallpaper and glass shaders), `motion.js` (springs), `wheel.js` (format wheel), `i18n.js` (texts), `app.js`
 - `tests/test_convert.py`: runs every conversion on generated files and checks the output. `python tests/test_convert.py [type]`
+
+## License
+
+[MIT](LICENSE). The packages installed on first start keep their own licenses; PyMuPDF, for example, is AGPL or commercial.
