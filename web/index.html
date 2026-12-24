@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07103a">
+  <title>ConvertAnything</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="home">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <h1 class="sr" data-t="title"></h1>
+
+  <div id="island" role="status"><div class="isl"></div></div>
+
+  <main>
+    <section id="A" class="surf tile" data-a="src">
+      <div class="wheel" role="spinbutton" tabindex="0" data-a="src"></div>
+    </section>
+    <span id="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+    <section id="B" class="surf tile" data-a="dst">
+      <div class="wheel" role="spinbutton" tabindex="0" data-a="dstHint"></div>
+      <button type="button" id="all" class="tap" data-a="all" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="1.700"/><circle cx="12" cy="6" r="1.700"/><circle cx="18" cy="6" r="1.700"/><circle cx="6" cy="12" r="1.700"/><circle cx="12" cy="12" r="1.700"/><circle cx="18" cy="12" r="1.700"/><circle cx="6" cy="18" r="1.700"/><circle cx="12" cy="18" r="1.700"/><circle cx="18" cy="18" r="1.700"/></svg></button>
+    </section>
+
+    <div id="seg" class="surf" role="radiogroup" data-a="quality">
+      <i class="pill"></i>
+      <button type="button" role="radio" data-q="high" aria-checked="true" data-t="high"></button>
+      <button type="button" role="radio" data-q="balanced" aria-checked="false" data-t="balanced"></button>
+      <button type="button" role="radio" data-q="small" aria-checked="false" data-t="small"></button>
+    </div>
+    <button type="button" id="go" class="surf"><span></span></button>
+    <section id="sheet" class="surf" data-a="files"><ul id="rows"></ul></section>
+  </main>
+
+  <nav id="tabs" class="surf" data-a="kinds"><div class="row"></div><div id="lens" aria-hidden="true"><div class="row"></div></div></nav>
+  <button type="button" id="plus" class="surf" data-a="add"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+
+  <button type="button" id="lang" class="tap" data-a="langTo"><i></i><span>EN</span><span>TR</span></button>
+  <button type="button" id="motion" class="tap" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 9c3-4 6-4 9 0s6 4 9 0M3 16c3-4 6-4 9 0s6 4 9 0"/></svg><span></span></button>
+
+  <div id="scrim" hidden></div>
+  <div id="pop" role="dialog" data-a="dst" hidden></div>
+  <input id="file" type="file" multiple hidden>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

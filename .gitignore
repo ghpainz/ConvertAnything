@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Binaries: ffmpeg comes with requirements.txt
+ffmpeg.exe
+ffmpeg
+build/
+dist/
